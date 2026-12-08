@@ -1,26 +1,2 @@
-# Core
-streamlit
-pandas
-python-dotenv
-
-# LLM & API
-anthropic
-google-generativeai
-google-api-python-client
-google-auth
-requests
-tenacity
-
-# Intelligence Tools
-fpdf2
-langdetect
-plotly
-app-store-scraper
-google-play-scraper
-
-# Deployment Stability
-setuptools
-wheel
-
-# Vercel entrypoint (app.py)
+# Slim set for the Vercel deployment (app.py). Full app deps: requirements-full.txt
 fastapi
